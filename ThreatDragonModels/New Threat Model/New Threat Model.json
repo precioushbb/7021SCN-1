@@ -114,7 +114,7 @@
           {
             "position": {
               "x": -153.00000000001774,
-              "y": -39.99999999995276
+              "y": -36
             },
             "size": {
               "width": 1210,
@@ -127,8 +127,8 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "872f0708-cecd-4c8b-a07c-f64496e83ac5",
             "zIndex": -1,
+            "id": "872f0708-cecd-4c8b-a07c-f64496e83ac5",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "INTERNET ZONE",
@@ -150,13 +150,6 @@
                 "c6615112-5fb7-42c4-a662-1b7d31ece859",
                 "532f99ef-08f3-46de-bf0c-57cd9d9a7a65"
               ]
-            },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove"
-              ],
-              "name": null
             }
           },
           {
