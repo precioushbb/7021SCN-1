@@ -862,12 +862,6 @@
               "x": 490,
               "y": 400
             },
-            "vertices": [
-              {
-                "x": 230,
-                "y": 530
-              }
-            ],
             "tools": {
               "items": [
                 "boundary",
@@ -1257,7 +1251,13 @@
                 "target-arrowhead"
               ],
               "name": null
-            }
+            },
+            "vertices": [
+              {
+                "x": 230,
+                "y": 530
+              }
+            ]
           },
           {
             "shape": "flow",
