@@ -3447,6 +3447,10 @@
             },
             "vertices": [
               {
+                "x": 1100,
+                "y": 330
+              },
+              {
                 "x": 1110,
                 "y": 340
               },
@@ -4007,6 +4011,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 17,
             "ports": {
               "groups": {
                 "top": {
@@ -4104,8 +4109,7 @@
               "storesCredentials": false,
               "storesInventory": false,
               "threats": []
-            },
-            "zIndex": 17
+            }
           },
           {
             "position": {
@@ -4128,6 +4132,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 18,
             "ports": {
               "groups": {
                 "top": {
@@ -4224,8 +4229,7 @@
               "isWebApplication": false,
               "privilegeLevel": "",
               "threats": []
-            },
-            "zIndex": 18
+            }
           },
           {
             "shape": "flow",
@@ -4272,18 +4276,23 @@
               "cell": "9e7c4b71-3b99-4a02-9466-ba266c05c0bd",
               "port": "bccf9b03-462a-452e-9bfe-507571ea301e"
             },
-            "vertices": [
-              {
-                "x": 1020,
-                "y": 360
-              },
-              {
-                "x": 1250,
-                "y": 160
-              }
-            ],
             "tools": {
               "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
                 "boundary",
                 "button-remove",
                 "vertices",
@@ -4456,7 +4465,17 @@
                 "target-arrowhead"
               ],
               "name": null
-            }
+            },
+            "vertices": [
+              {
+                "x": 1020,
+                "y": 360
+              },
+              {
+                "x": 1250,
+                "y": 160
+              }
+            ]
           }
         ]
       },
