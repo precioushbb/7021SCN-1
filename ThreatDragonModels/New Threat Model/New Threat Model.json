@@ -112,6 +112,54 @@
             }
           },
           {
+            "position": {
+              "x": -153.00000000001774,
+              "y": -39.99999999995276
+            },
+            "size": {
+              "width": 1210,
+              "height": 690
+            },
+            "attrs": {
+              "label": {
+                "text": "INTERNET ZONE"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "872f0708-cecd-4c8b-a07c-f64496e83ac5",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "INTERNET ZONE",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [
+                "8abdab88-43eb-4827-8a16-864905b1cc8b",
+                "1101cb5d-4c84-48da-86d1-0fdaf5fe2891"
+              ],
+              "containedElements": [
+                "34668244-9b33-463c-b0b1-5ebbd4084c19",
+                "1f846513-3b74-4a29-93ba-5b808b24837f",
+                "b56038ee-426e-441e-9d34-e5f338cf9141",
+                "3c55b3f6-dac9-4fa3-8881-66b0fdb8f5bf",
+                "d631d742-1d23-42da-a47b-d24abc7f8a3b",
+                "2a7ad784-e6e8-42a7-a2c4-2cb7a72f6a72",
+                "67c31af0-576b-41e1-b587-d781a8f49f4d",
+                "c6615112-5fb7-42c4-a662-1b7d31ece859",
+                "532f99ef-08f3-46de-bf0c-57cd9d9a7a65"
+              ]
+            },
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove"
+              ],
+              "name": null
+            }
+          },
+          {
             "shape": "flow",
             "attrs": {
               "line": {
@@ -120,7 +168,7 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": ""
+                  "name": "block"
                 },
                 "strokeDasharray": null
               }
@@ -137,7 +185,7 @@
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
-              "isBidirectional": false,
+              "isBidirectional": true,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
@@ -158,8 +206,16 @@
             },
             "vertices": [
               {
+                "x": 210,
+                "y": 190
+              },
+              {
                 "x": 220,
                 "y": 190
+              },
+              {
+                "x": 300,
+                "y": 220
               }
             ]
           },
@@ -270,7 +326,7 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": ""
+                  "name": "block"
                 },
                 "strokeDasharray": null
               }
@@ -287,7 +343,7 @@
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
-              "isBidirectional": false,
+              "isBidirectional": true,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
@@ -338,7 +394,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "872f0708-cecd-4c8b-a07c-f64496e83ac5"
+              ]
             },
             "labels": [
               "Receipt"
@@ -395,7 +453,8 @@
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [
-                "b56038ee-426e-441e-9d34-e5f338cf9141"
+                "b56038ee-426e-441e-9d34-e5f338cf9141",
+                "872f0708-cecd-4c8b-a07c-f64496e83ac5"
               ]
             },
             "labels": [
@@ -426,7 +485,7 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": ""
+                  "name": "block"
                 },
                 "strokeDasharray": null
               }
@@ -443,7 +502,7 @@
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
-              "isBidirectional": false,
+              "isBidirectional": true,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
@@ -461,7 +520,13 @@
             "target": {
               "x": 330,
               "y": 120
-            }
+            },
+            "vertices": [
+              {
+                "x": 240,
+                "y": 90
+              }
+            ]
           },
           {
             "shape": "flow",
@@ -472,7 +537,7 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": ""
+                  "name": "block"
                 },
                 "strokeDasharray": null
               }
@@ -489,7 +554,7 @@
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
-              "isBidirectional": false,
+              "isBidirectional": true,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
@@ -512,6 +577,14 @@
               {
                 "x": 270,
                 "y": 20
+              },
+              {
+                "x": 330,
+                "y": 20
+              },
+              {
+                "x": 380,
+                "y": 40
               }
             ]
           },
@@ -1214,7 +1287,7 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": ""
+                  "name": "block"
                 },
                 "strokeDasharray": null
               }
@@ -1231,7 +1304,7 @@
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
-              "isBidirectional": false,
+              "isBidirectional": true,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
@@ -1256,52 +1329,6 @@
                 "y": 70
               }
             ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 20,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "Makes Donation",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Makes Donation"
-            ],
-            "id": "1eb158be-d6bf-422d-898a-0e60aba896d3",
-            "source": {
-              "x": 590,
-              "y": 310
-            },
-            "target": {
-              "cell": "67c31af0-576b-41e1-b587-d781a8f49f4d",
-              "port": "0b427274-b6d1-4935-aa72-7e4a2cb314a9"
-            }
           },
           {
             "position": {
@@ -1419,6 +1446,58 @@
               "providesAuthentication": false,
               "threats": []
             }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 22,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Makes Donation",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Makes Donation"
+            ],
+            "id": "1eb158be-d6bf-422d-898a-0e60aba896d3",
+            "source": {
+              "x": 770,
+              "y": 310
+            },
+            "target": {
+              "x": 590,
+              "y": 300
+            },
+            "vertices": [
+              {
+                "x": 740,
+                "y": 310
+              }
+            ]
           }
         ]
       },
