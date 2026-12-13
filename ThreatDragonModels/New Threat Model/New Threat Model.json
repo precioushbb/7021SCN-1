@@ -1513,7 +1513,7 @@
             },
             "attrs": {
               "text": {
-                "text": "2.0: THERAPIST \nAPPROVAL"
+                "text": "2.0: CHAT &\nVIDEO CALL\nMANAGEMENT"
               },
               "body": {
                 "stroke": "#333333",
@@ -1609,7 +1609,7 @@
             "id": "83336f1a-f1f5-427b-9d79-31edad6a308a",
             "data": {
               "type": "tm.Process",
-              "name": "2.0: THERAPIST \nAPPROVAL",
+              "name": "2.0: CHAT &\nVIDEO CALL\nMANAGEMENT",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -2916,7 +2916,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Therapist Application Details",
+              "name": "Signup/Login Details\n",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -2930,37 +2930,21 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Therapist Application Details"
+              "Signup/Login Details\n"
             ],
-            "id": "185acd66-660b-42f4-b47d-5a58c535900b",
+            "id": "30963e28-5e75-4744-8c18-7c1b04da92e6",
             "source": {
-              "x": 280,
-              "y": 450
+              "x": 346,
+              "y": 445
             },
             "target": {
-              "x": 880,
-              "y": 120
+              "cell": "e9f0e83c-0466-43bf-a98c-d61be38078ec",
+              "port": "d1152677-093b-4edb-8d0d-0c579b5f3661"
             },
             "vertices": [
               {
-                "x": 310,
-                "y": 420
-              },
-              {
-                "x": 330,
-                "y": 390
-              },
-              {
-                "x": 440,
-                "y": 230
-              },
-              {
-                "x": 560,
-                "y": 230
-              },
-              {
-                "x": 640,
-                "y": 200
+                "x": 630,
+                "y": 300
               }
             ]
           },
@@ -2984,7 +2968,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Data Flow",
+              "name": "Email confirmation/\nUser details",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -2998,21 +2982,25 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Data Flow"
+              "Email confirmation/\nUser details"
             ],
-            "id": "30963e28-5e75-4744-8c18-7c1b04da92e6",
+            "id": "db269f8c-1a47-4e82-a2c4-ec2b617165a7",
             "source": {
-              "x": 346,
-              "y": 445
+              "x": 280,
+              "y": 450
             },
             "target": {
-              "cell": "e9f0e83c-0466-43bf-a98c-d61be38078ec",
-              "port": "d1152677-093b-4edb-8d0d-0c579b5f3661"
+              "x": 880,
+              "y": 130
             },
             "vertices": [
               {
-                "x": 630,
-                "y": 300
+                "x": 570,
+                "y": 240
+              },
+              {
+                "x": 650,
+                "y": 200
               }
             ]
           },
@@ -3387,7 +3375,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "email confirmation/\nuser details",
+              "name": "Email confirmation/\nUser details",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -3401,7 +3389,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "email confirmation/\nuser details"
+              "Email confirmation/\nUser details"
             ],
             "id": "3d6da19f-607c-4ecd-a910-dae12609424a",
             "source": {
@@ -3414,7 +3402,7 @@
             },
             "vertices": [
               {
-                "x": 640,
+                "x": 660,
                 "y": 150
               },
               {
@@ -3474,6 +3462,52 @@
                 "y": 85
               }
             ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 16,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "0fdcb076-5597-4368-99ce-2ae4d218f428",
+            "source": {
+              "x": 266,
+              "y": 130
+            },
+            "target": {
+              "x": 366,
+              "y": 230
+            }
           }
         ]
       },
