@@ -95,8 +95,8 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "b56038ee-426e-441e-9d34-e5f338cf9141",
             "zIndex": -1,
+            "id": "b56038ee-426e-441e-9d34-e5f338cf9141",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "EXTERNAL ZONE",
@@ -414,6 +414,104 @@
               {
                 "x": 533.5,
                 "y": 490
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Browse & Search Articles",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Browse & Search Articles"
+            ],
+            "id": "6a6dd91e-773d-49ff-9711-d93b516517ad",
+            "source": {
+              "x": 169,
+              "y": 70
+            },
+            "target": {
+              "x": 330,
+              "y": 120
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Chat/Video \nCall Therapists",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Chat/Video \nCall Therapists"
+            ],
+            "id": "970df0e1-5f57-43b2-a2c7-2d8d7fd458fe",
+            "source": {
+              "x": 106,
+              "y": 50
+            },
+            "target": {
+              "x": 430,
+              "y": 70
+            },
+            "vertices": [
+              {
+                "x": 270,
+                "y": 20
               }
             ]
           },
